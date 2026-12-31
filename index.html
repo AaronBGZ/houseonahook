@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>House on a Hook</title>
+<meta name="description" content="Every day a crane drops one small house somewhere nobody should live. You choose where it goes next.">
+<meta property="og:title" content="House on a Hook">
+<meta property="og:description" content="Your house. Terrible locations. You choose the next one.">
+<meta property="og:image" content="https://aaronbgz.github.io/houseonahook/img/share.jpg">
+<meta property="og:url" content="https://aaronbgz.github.io/houseonahook/">
+<meta name="theme-color" content="#9e5ada">
+<link rel="icon" href="img/icon-64.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/baloo2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="sky">
+  <div class="wrap">
+    <button class="house" type="button" aria-label="Give the house a push"><img src="img/house.webp" width="1080" height="1080" alt="A small white house with a purple roof and a yellow door hangs from a big yellow crane hook"></button>
+    <div class="say">
+      <h1>Your house. Terrible locations.</h1>
+      <p>Every day a crane drops one small house somewhere nobody should live. We fix the problems one by one until you could move in. And in the end it turns out that something like it really exists.</p>
+      <ul class="watch">
+        <li><a href="https://www.instagram.com/houseonahook/">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@houseonahook">TikTok</a></li>
+        <li><a href="https://www.youtube.com/channel/UC13TPW-Ph6pZ84wxuy3jPbQ">YouTube</a></li>
+        <li><a href="https://www.facebook.com/house.on.a.hook">Facebook</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="been">
+    <div class="wrap">
+      <h2>Where it goes</h2>
+      <p>Each film ends with the real thing: a building, a town, a plan. We won't spoil it here.</p>
+      <ul class="row">
+        <li><img src="img/antarctica.webp" width="540" height="960" alt="The house over the ice of Antarctica, terrible location no. 1. A penguin looks up."></li>
+        <li><img src="img/moon.webp" width="540" height="960" alt="The house over the Moon, terrible location no. 2, with the Earth behind it" loading="lazy"></li>
+        <li><img src="img/volcano.webp" width="540" height="960" alt="The house over a volcano, terrible location no. 3, under a red sky" loading="lazy"></li>
+        <li class="next"><span class="sign"><b>Your idea</b><span>write it under any film</span></span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="told">
+    <div class="wrap three">
+      <div>
+        <h2>You choose the next place</h2>
+        <p>Write one place in a comment. The bottom of the sea, the inside of a cloud, your old school. We count every suggestion, and the one most people ask for gets built.</p>
+      </div>
+      <div>
+        <h2>How the films are made</h2>
+        <p>Our own 3D program draws every picture. There are no photos and no filmed scenes in them. The voice is synthetic, AI writes the stories, and every fact comes from a source.</p>
+        <p>The replies to your comments are automated too. They come from the penguin, who moved in with the house in Antarctica.</p>
+      </div>
+      <div>
+        <h2>The program called House on a Hook</h2>
+        <p>The small program that publishes these films has the same name. We use it for our own four accounts and nothing else. On YouTube it has access to our own channel, to upload the films and to read how often they were watched. Nobody else can sign in to it.</p>
+        <p>What it does with your comments is on the <a href="privacy.html">privacy page</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><span>Questions? Write to <a href="https://www.instagram.com/houseonahook/">@houseonahook</a> on Instagram.</span></div></footer>
+<script>
+const house = document.querySelector('.house');
+const push = () => { house.classList.remove('swing'); void house.offsetWidth; house.classList.add('swing'); };
+house.addEventListener('click', push);
+house.querySelector('img').decode().then(push, () => {});
+</script>
+</body>
+</html>
